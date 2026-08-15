@@ -1,7 +1,7 @@
 import { PublicKey } from "@solana/web3.js";
 
 export const PROGRAM_ID = new PublicKey(
-  "84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb",
+  "dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2",
 );
 
 export const DEVNET_RPC = "https://api.devnet.solana.com";

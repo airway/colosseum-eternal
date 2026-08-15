@@ -15,6 +15,6 @@ test("string and u64 round-trip in Anchor/Borsh layout", () => {
 });
 
 test("base58 matches Solana pubkey encoding", () => {
-  const key = new PublicKey("84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb");
+  const key = new PublicKey("dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2");
   assert.equal(encodeBase58(key.toBytes()), key.toBase58());
 });

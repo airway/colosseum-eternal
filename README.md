@@ -8,28 +8,26 @@ v1 release is a funder signature. Anyone can top up an open or claimed milestone
 
 ## Live (devnet)
 
-- **App:** https://quarry.astonishing-pedestrian.workers.dev
-- **Durable URL (after GitHub Pages is enabled):** https://airway.github.io/colosseum-eternal/
-- **Program:** [`84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb`](https://explorer.solana.com/address/84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb?cluster=devnet)
+- **App:** https://quarry.astonishing-pedestrian.workers.dev/
+- **Program:** [`dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2`](https://explorer.solana.com/address/dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2?cluster=devnet)
 
 Demo mint is program-owned **qUSDC** (6 decimals, same interface as USDC). Production swaps the mint to Circle USDC on Solana: `4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU`.
 
-### Explorer — create → claim → release
+### Explorer
 
-Recorded on Solana devnet against the live program. Two wallets: the program rejects self-deal.
-
-| Step | Transaction |
+| What | Link |
 |---|---|
-| Create | _pending deploy — will be filled after the program is live_ |
-| Claim | _pending deploy_ |
-| Release | _pending deploy_ |
+| Program account | [dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2](https://explorer.solana.com/address/dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2?cluster=devnet) |
+| Deploy | [sCfQKrm93wBZjqM6aowCv7QNd9wVzdvdbcXVwJ1scdo6PizrqhGi411c8e4PJs4TCqKF51YkPWTc7zhWwXzueZc](https://explorer.solana.com/tx/sCfQKrm93wBZjqM6aowCv7QNd9wVzdvdbcXVwJ1scdo6PizrqhGi411c8e4PJs4TCqKF51YkPWTc7zhWwXzueZc?cluster=devnet) |
+
+Create → claim → release transaction links will be added when those txs land on this program.
 
 ## Use it
 
-You need two Phantom accounts (Account 1 = funder, Account 2 = builder).
+You need two Phantom accounts (Account 1 = funder, Account 2 = builder). The program rejects self-deal.
 
 1. Install [Phantom](https://phantom.app). Switch it to **Devnet**. Airdrop SOL from [faucet.solana.com](https://faucet.solana.com).
-2. Open the [hosted app](https://airway.github.io/colosseum-eternal/). Connect Phantom.
+2. Open the [hosted app](https://quarry.astonishing-pedestrian.workers.dev/). Connect Phantom.
 3. If the config PDA is empty, click **Initialize program** (once).
 4. Click **Drip 50 qUSDC**.
 5. **Fund a milestone** — default example is a public Anchor issue. Lock 25 qUSDC.
