@@ -18,12 +18,15 @@ Demo mint is program-owned **qUSDC** (6 decimals, same interface as USDC). Produ
 
 ### Explorer
 
-Official-devnet deploy of `7d6F…`. Create → claim → release txs are not listed until Launch Pad sends them.
+Official-devnet txs against live `7d6F…`.
 
 | What | Link |
 |---|---|
 | Program account | [7d6FakCQPwtnJLvQKkdCLwvao6dUxCh29cMhEBfGCXMW](https://explorer.solana.com/address/7d6FakCQPwtnJLvQKkdCLwvao6dUxCh29cMhEBfGCXMW?cluster=devnet) |
 | Deploy | [56pUjsLgZo3rb4uW6rqv45gx1mrqjLrXoB6k5qrmKL5zrqNJprc8gw1rXeaHQ6XB2gc5BEHUtBfsfiZKRx56pBWe](https://explorer.solana.com/tx/56pUjsLgZo3rb4uW6rqv45gx1mrqjLrXoB6k5qrmKL5zrqNJprc8gw1rXeaHQ6XB2gc5BEHUtBfsfiZKRx56pBWe?cluster=devnet) |
+| Create | [5TQK2sHTPGTcPH8sMdfYQCjG9vWUFczCBLB5UVbCkwFYoEZa1TQK3qN5Umyp4WMd2ckyaxYfrFcFh5G5gSFR59wA](https://explorer.solana.com/tx/5TQK2sHTPGTcPH8sMdfYQCjG9vWUFczCBLB5UVbCkwFYoEZa1TQK3qN5Umyp4WMd2ckyaxYfrFcFh5G5gSFR59wA?cluster=devnet) |
+| Claim | [ZJmLDhU1TuAiGT3jD6Ma3DerTEizujt37Y7cCGrCNmbPdi9ZC5JAmR8s3ooKKXqmH5fp63jT8owBrBKGp3DFZzk](https://explorer.solana.com/tx/ZJmLDhU1TuAiGT3jD6Ma3DerTEizujt37Y7cCGrCNmbPdi9ZC5JAmR8s3ooKKXqmH5fp63jT8owBrBKGp3DFZzk?cluster=devnet) |
+| Release | [mCGkrhnEcnoVZs5MAzKHZZGugm63Sgw2BrueNcEbossVEdZxEmP38WJDzwsfgAbfbqgwrtNkd9DupJbCvSRAcDc](https://explorer.solana.com/tx/mCGkrhnEcnoVZs5MAzKHZZGugm63Sgw2BrueNcEbossVEdZxEmP38WJDzwsfgAbfbqgwrtNkd9DupJbCvSRAcDc?cluster=devnet) |
 
 ## Use it
 
