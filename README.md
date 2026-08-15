@@ -11,13 +11,13 @@ v1 release is a funder signature. Anyone can top up an open or claimed milestone
 - **App:** https://quarry.astonishing-pedestrian.workers.dev/
 - **Program id:** [`dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2`](https://explorer.solana.com/address/dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2?cluster=devnet)
 
-**Status:** the program was BPF-closed after the same-day demo. Programdata `J2sk6X4s6cXWDSMKWYySbdQ9WdUB58c29ewL6ySLbTFx` is null, so invokes fail. It is being restored. `84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb` is abandoned and was never live.
+`84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb` is abandoned and was never live. Do not treat it as the program.
 
 Demo mint is program-owned **qUSDC** (6 decimals, same interface as USDC). Production swaps the mint to Circle USDC on Solana: `4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU`.
 
 ### Explorer
 
-These official-devnet transactions are real. They landed against `dWMh…` before the program was closed.
+These official-devnet transactions are real. They landed against `dWMh…`.
 
 | What | Link |
 |---|---|
@@ -32,7 +32,7 @@ These official-devnet transactions are real. They landed against `dWMh…` befor
 
 ## Use it
 
-You need two Phantom accounts (Account 1 = funder, Account 2 = builder). The program rejects self-deal. New invokes will fail until the program is restored.
+You need two Phantom accounts (Account 1 = funder, Account 2 = builder). The program rejects self-deal.
 
 1. Install [Phantom](https://phantom.app). Switch it to **Devnet**. Airdrop SOL from [faucet.solana.com](https://faucet.solana.com).
 2. Open the [hosted app](https://quarry.astonishing-pedestrian.workers.dev/). Connect Phantom.
