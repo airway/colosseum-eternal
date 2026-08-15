@@ -1,0 +1,16 @@
+node_modules
+dist
+.anchor
+.DS_Store
+.env
+.env.*
+!.env.example
+target
+test-ledger
+.local
+*.so
+!tests/fixtures/*.so
+id.json
+*-keypair.json
+app/dist
+.vite
