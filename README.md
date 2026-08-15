@@ -9,24 +9,21 @@ v1 release is a funder signature. Anyone can top up an open or claimed milestone
 ## Live (devnet)
 
 - **App:** https://quarry.astonishing-pedestrian.workers.dev/
-- **Program id:** [`dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2`](https://explorer.solana.com/address/dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2?cluster=devnet)
+- **Program id:** [`AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus`](https://explorer.solana.com/address/AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus?cluster=devnet)
+- **Programdata:** [`FqT8qCeRpJ3ijSrPc3eLuZVZMVoMCuyghmAGygBnUtHa`](https://explorer.solana.com/address/FqT8qCeRpJ3ijSrPc3eLuZVZMVoMCuyghmAGygBnUtHa?cluster=devnet)
 
-`84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb` is abandoned and was never live. Do not treat it as the program.
+`dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2` and `84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb` are dead. Do not treat them as the program.
 
 Demo mint is program-owned **qUSDC** (6 decimals, same interface as USDC). Production swaps the mint to Circle USDC on Solana: `4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU`.
 
 ### Explorer
 
-Official-devnet loop against `dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2`:
+Official-devnet deploy of `AvAX…`. Create → claim → release txs are not listed until Launch Pad sends them.
 
-| What | Transaction |
+| What | Link |
 |---|---|
-| Initialize | [4boun3aKELDKWsE28YDg5WNks5Jmspgf4LqhENihDowUBExeSRFiL2G3C2FojDCDN51QPReJpyU5Gth75m9Fwcfi](https://explorer.solana.com/tx/4boun3aKELDKWsE28YDg5WNks5Jmspgf4LqhENihDowUBExeSRFiL2G3C2FojDCDN51QPReJpyU5Gth75m9Fwcfi?cluster=devnet) |
-| Drip | [2r1ocu45MXkip6c73UjFoLCX64x9nxV8gjjGrG4BjyKQ2j6byDFAU8t8f23izcqGpx2pZR18H6TrsmGhDSqCTfth](https://explorer.solana.com/tx/2r1ocu45MXkip6c73UjFoLCX64x9nxV8gjjGrG4BjyKQ2j6byDFAU8t8f23izcqGpx2pZR18H6TrsmGhDSqCTfth?cluster=devnet) |
-| Create | [4neEQjQLnK7XmP5emosRVYAireH7iCgtwNmUfw6ZhbZpHA9y4kkRzsnSiUAti1FTFRnNDxJZL5RoZmuBTWYdu3k9](https://explorer.solana.com/tx/4neEQjQLnK7XmP5emosRVYAireH7iCgtwNmUfw6ZhbZpHA9y4kkRzsnSiUAti1FTFRnNDxJZL5RoZmuBTWYdu3k9?cluster=devnet) |
-| Claim | [4kRTCyCxWbWt1jouGedE5CNBGpgsia7a2v7WZTTx8eVNzC8WR5QchzaUaKdGdgzuQcdRAvAS4sR11hDi9jskNF6w](https://explorer.solana.com/tx/4kRTCyCxWbWt1jouGedE5CNBGpgsia7a2v7WZTTx8eVNzC8WR5QchzaUaKdGdgzuQcdRAvAS4sR11hDi9jskNF6w?cluster=devnet) |
-| Submit work | [4rG15xiUVNnHfADDQJ8VtGR6NnDKL2WukiBA7duq4B9cPB8Y3ncdYpbs5cvp54QZHgz24rW5PrwQtwWK7RyKoSFD](https://explorer.solana.com/tx/4rG15xiUVNnHfADDQJ8VtGR6NnDKL2WukiBA7duq4B9cPB8Y3ncdYpbs5cvp54QZHgz24rW5PrwQtwWK7RyKoSFD?cluster=devnet) |
-| Release | [SkeJSxCE9xLSaJA63ZrKg5niWPMqkPQ1E7WRZCTePuah2gkpTLaHD5W3EPL3wsgbpwhbkTHnP6SUag1LGgpLZmG](https://explorer.solana.com/tx/SkeJSxCE9xLSaJA63ZrKg5niWPMqkPQ1E7WRZCTePuah2gkpTLaHD5W3EPL3wsgbpwhbkTHnP6SUag1LGgpLZmG?cluster=devnet) |
+| Program account | [AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus](https://explorer.solana.com/address/AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus?cluster=devnet) |
+| Deploy | [3djbk8JPXF34BJmJ63aJmTRGE1ZS1txcKtNFRmqPXweg2ABUJ3adezTiePvHU4T9jGEpb5Bip3xB5jDcC5YdaRLM](https://explorer.solana.com/tx/3djbk8JPXF34BJmJ63aJmTRGE1ZS1txcKtNFRmqPXweg2ABUJ3adezTiePvHU4T9jGEpb5Bip3xB5jDcC5YdaRLM?cluster=devnet) |
 
 ## Use it
 

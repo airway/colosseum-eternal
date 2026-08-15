@@ -7,10 +7,10 @@ resolution = true
 skip-lint = false
 
 [programs.localnet]
-quarry = "dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2"
+quarry = "AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus"
 
 [programs.devnet]
-quarry = "dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2"
+quarry = "AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus"
 
 [provider]
 cluster = "devnet"

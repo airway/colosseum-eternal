@@ -16,7 +16,7 @@ mkdir -p target/deploy
 if [[ ! -f target/deploy/quarry-keypair.json ]]; then
   solana-keygen new --no-bip39-passphrase -o target/deploy/quarry-keypair.json --force
   echo "Generated target/deploy/quarry-keypair.json"
-  echo "If its pubkey is not dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2, update declare_id! and app/src/lib/constants.ts"
+  echo "If its pubkey is not AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus, update declare_id! and app/src/lib/constants.ts"
 fi
 
 if ! pgrep -f solana-test-validator >/dev/null; then

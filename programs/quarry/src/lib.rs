@@ -21,7 +21,7 @@ use errors::QuarryError;
 use issue::{hash_issue, normalize_issue_url, normalize_work_url, MAX_TITLE};
 use state::*;
 
-declare_id!("dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2");
+declare_id!("AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus");
 
 #[program]
 pub mod quarry {

@@ -2,7 +2,7 @@
  * Checks that the Quarry program account exists on the configured cluster.
  * Run after `npm run localnet` (or a devnet deploy).
  */
-const PROGRAM_ID = "dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2";
+const PROGRAM_ID = "AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus";
 
 async function main() {
   const url = process.env.RPC_URL ?? "http://127.0.0.1:8899";
