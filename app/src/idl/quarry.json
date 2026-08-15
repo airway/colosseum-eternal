@@ -1,0 +1,25 @@
+{
+  "address": "84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb",
+  "metadata": {
+    "name": "quarry",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Issue-addressable USDC milestone escrow for open-source work"
+  },
+  "instructions": [
+    { "name": "initialize", "discriminator": [175, 175, 109, 31, 13, 152, 155, 237] },
+    { "name": "drip", "discriminator": [215, 250, 141, 179, 116, 10, 187, 192] },
+    { "name": "create_bounty", "discriminator": [122, 90, 14, 143, 8, 125, 200, 2] },
+    { "name": "top_up", "discriminator": [236, 225, 96, 9, 60, 106, 77, 208] },
+    { "name": "claim", "discriminator": [62, 198, 214, 193, 213, 159, 108, 210] },
+    { "name": "unclaim", "discriminator": [110, 199, 209, 221, 69, 10, 4, 190] },
+    { "name": "submit_work", "discriminator": [158, 80, 101, 51, 114, 130, 101, 253] },
+    { "name": "release", "discriminator": [253, 249, 15, 206, 28, 127, 193, 241] },
+    { "name": "cancel", "discriminator": [232, 219, 223, 41, 219, 236, 220, 190] }
+  ],
+  "accounts": [
+    { "name": "Bounty", "discriminator": [237, 16, 105, 198, 19, 69, 242, 234] },
+    { "name": "Config", "discriminator": [155, 12, 170, 224, 30, 250, 204, 130] },
+    { "name": "DripState", "discriminator": [72, 233, 212, 150, 66, 123, 163, 14] }
+  ]
+}

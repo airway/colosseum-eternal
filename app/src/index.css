@@ -1,0 +1,170 @@
+:root {
+  --basalt: #14110e;
+  --stone: #221c16;
+  --ledge: #2f261d;
+  --limestone: #c9b89a;
+  --chalk: #f4ead8;
+  --copper: #d27a45;
+  --copper-deep: #a85a2e;
+  --dust: #8d7f6c;
+  --moss: #7f9a74;
+  --cinnabar: #c45c4a;
+  --line: rgba(244, 234, 216, 0.12);
+  font-family: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  color: var(--chalk);
+  background: var(--basalt);
+  line-height: 1.45;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; min-height: 100%; }
+body {
+  background:
+    radial-gradient(1200px 500px at 10% -10%, rgba(210, 122, 69, 0.16), transparent 50%),
+    radial-gradient(900px 400px at 100% 0%, rgba(127, 154, 116, 0.08), transparent 45%),
+    var(--basalt);
+}
+
+button, input, select { font: inherit; }
+a { color: var(--copper); }
+button {
+  background: var(--copper);
+  color: #1a120c;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.65rem 1.1rem;
+  cursor: pointer;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: 600;
+}
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+button.ghost { background: transparent; color: var(--chalk); border: 1px solid var(--line); }
+button.danger { background: var(--cinnabar); color: #fff; }
+button.on { background: var(--chalk); color: var(--basalt); }
+
+.page { max-width: 1080px; margin: 0 auto; padding: 1.25rem 1.25rem 4rem; }
+.top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; gap: 0.75rem; align-items: center; cursor: pointer; }
+.brand strong { display: block; font-size: 1.35rem; letter-spacing: 0.02em; }
+.brand em { display: block; font-style: normal; color: var(--dust); font-family: "IBM Plex Sans", sans-serif; font-size: 0.78rem; }
+.mark {
+  width: 2.4rem; height: 2.4rem; border-radius: 0.6rem;
+  display: grid; place-items: center;
+  background: linear-gradient(160deg, var(--copper), var(--copper-deep));
+  color: #1a120c; font-size: 1.2rem;
+}
+.top nav { display: flex; gap: 0.4rem; }
+.top nav button { background: var(--ledge); color: var(--chalk); }
+.top nav button.on { background: var(--chalk); color: var(--basalt); }
+.wallet-row { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.cluster { display: flex; flex-direction: column; font-family: "IBM Plex Sans", sans-serif; font-size: 0.7rem; color: var(--dust); text-transform: uppercase; letter-spacing: 0.08em; }
+.cluster select {
+  background: var(--stone); color: var(--chalk); border: 1px solid var(--line);
+  border-radius: 0.4rem; padding: 0.35rem 0.5rem;
+}
+.pill {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.78rem;
+  border: 1px solid var(--line);
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  color: var(--limestone);
+}
+.wallet-adapter-button { background: var(--chalk) !important; color: var(--basalt) !important; height: 40px !important; }
+
+.hero { padding: 2.4rem 0 1.2rem; max-width: 40rem; }
+.eyebrow {
+  font-family: "IBM Plex Sans", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  color: var(--copper);
+  margin: 0 0 0.6rem;
+}
+h1 { font-weight: 560; font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.1; margin: 0 0 0.8rem; }
+.lede { color: var(--limestone); margin: 0; font-size: 1.05rem; }
+.muted { color: var(--dust); }
+.hint { color: var(--limestone); font-size: 0.9rem; margin: 0; }
+
+.flash {
+  display: flex; justify-content: space-between; gap: 1rem; align-items: center;
+  padding: 0.8rem 1rem; border-radius: 0.7rem; margin: 0.5rem 0 1rem;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+.flash.ok { background: rgba(127, 154, 116, 0.18); border: 1px solid rgba(127, 154, 116, 0.4); }
+.flash.err { background: rgba(196, 92, 74, 0.16); border: 1px solid rgba(196, 92, 74, 0.4); }
+
+.demo, .panel {
+  background: linear-gradient(180deg, var(--stone), #1b1612);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: 1.2rem 1.3rem;
+  margin: 1rem 0;
+}
+.demo h2, .panel h2, .board h2 { margin: 0 0 0.6rem; font-size: 1.25rem; }
+.demo ol { margin: 0; padding-left: 1.2rem; color: var(--limestone); }
+.demo li.done { color: var(--moss); }
+.demo-actions { display: flex; gap: 0.5rem; margin-top: 1rem; flex-wrap: wrap; }
+
+.form { display: grid; gap: 0.75rem; max-width: 36rem; }
+label { display: grid; gap: 0.35rem; font-family: "IBM Plex Sans", sans-serif; font-size: 0.85rem; color: var(--dust); }
+input {
+  background: var(--basalt);
+  border: 1px solid var(--line);
+  color: var(--chalk);
+  border-radius: 0.55rem;
+  padding: 0.7rem 0.8rem;
+}
+
+.board-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.filters { display: flex; gap: 0.35rem; }
+.filters button { background: var(--ledge); color: var(--chalk); padding: 0.35rem 0.7rem; font-size: 0.8rem; }
+.cards { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0.8rem; }
+.card {
+  width: 100%;
+  text-align: left;
+  background: var(--ledge);
+  color: var(--chalk);
+  border-radius: 0.9rem;
+  padding: 1rem;
+  display: grid;
+  gap: 0.35rem;
+  min-height: 10rem;
+  align-content: start;
+}
+.card .url { color: var(--dust); font-size: 0.78rem; word-break: break-all; font-family: "IBM Plex Mono", monospace; }
+.card .amt { font-family: "IBM Plex Mono", monospace; color: var(--limestone); }
+.status {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  width: fit-content;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  background: var(--ledge);
+}
+.status.open { color: #1a120c; background: var(--limestone); }
+.status.claimed { color: #1a120c; background: var(--copper); }
+.status.released { color: #1a120c; background: var(--moss); }
+.status.cancelled { color: var(--chalk); background: #3a3028; }
+
+.detail dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.8rem; }
+.detail dt { font-family: "IBM Plex Sans", sans-serif; font-size: 0.72rem; color: var(--dust); text-transform: uppercase; letter-spacing: 0.08em; }
+.detail dd { margin: 0.15rem 0 0; font-family: "IBM Plex Mono", monospace; }
+.actions { display: grid; gap: 0.7rem; margin-top: 1rem; }
+.topup { display: flex; gap: 0.5rem; }
+.topup input { flex: 1; }
+.back { background: transparent; color: var(--limestone); padding: 0; width: fit-content; }
+
+footer { margin-top: 2.5rem; color: var(--dust); font-family: "IBM Plex Sans", sans-serif; font-size: 0.85rem; }

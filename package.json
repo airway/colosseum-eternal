@@ -1,0 +1,14 @@
+{
+  "name": "quarry",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Issue-addressable USDC milestone escrow for open-source work on Solana",
+  "scripts": {
+    "app": "npm run dev --prefix app",
+    "build:app": "npm run build --prefix app",
+    "test": "npm test --prefix app && cargo test --manifest-path programs/quarry/Cargo.toml --lib -- --nocapture",
+    "test:deployed": "npx --yes tsx tests/quarry.ts",
+    "test:app": "npm test --prefix app",
+    "localnet": "bash scripts/localnet.sh"
+  }
+}
