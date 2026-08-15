@@ -1,8 +1,8 @@
-//! Quarry — issue-addressable USDC milestone escrow.
+//! Quarry — generic USDC milestone escrow.
 //!
-//! A GitHub issue URL hashes to a PDA. That PDA *is* the bounty: funders lock
-//! SPL tokens (qUSDC on devnet, USDC in production), a builder claims exclusive
-//! work rights, and the original funder releases payment when the PR lands.
+//! A GitHub issue URL hashes to a PDA. That PDA *is* the milestone: a funder
+//! locks SPL tokens (qUSDC on devnet, USDC in production), a builder claims
+//! exclusive work rights, and the funder releases payment when the work lands.
 //!
 //! v1 release is manual (no GitHub oracle). Discovery is `getProgramAccounts`.
 //! There is no backend and no custodial wallet.

@@ -2,7 +2,7 @@
   "name": "quarry",
   "private": true,
   "version": "0.1.0",
-  "description": "Issue-addressable USDC milestone escrow for open-source work on Solana",
+  "description": "Generic USDC milestone escrow on Solana. A GitHub issue URL is the addressable key.",
   "scripts": {
     "app": "npm run dev --prefix app",
     "build:app": "npm run build --prefix app",

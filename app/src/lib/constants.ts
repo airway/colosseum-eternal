@@ -7,7 +7,7 @@ export const PROGRAM_ID = new PublicKey(
 export const DEVNET_RPC = "https://api.devnet.solana.com";
 export const LOCALNET_RPC = "http://127.0.0.1:8899";
 
-/** Circle USDC on Solana devnet — production mint swap is this constant. */
+/** Circle USDC on Solana devnet. Production swaps the demo mint to this. */
 export const DEVNET_USDC_MINT = new PublicKey(
   "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
 );

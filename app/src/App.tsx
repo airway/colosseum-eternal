@@ -153,7 +153,7 @@ function Shell({
           </span>
           <div>
             <strong>Quarry</strong>
-            <em>Issue-addressable USDC escrow</em>
+            <em>USDC milestone escrow</em>
           </div>
         </div>
         <nav>
@@ -161,7 +161,7 @@ function Shell({
             Board
           </button>
           <button className={view === "create" ? "on" : ""} onClick={() => setView("create")}>
-            Fund an issue
+            Fund a milestone
           </button>
         </nav>
         <div className="wallet-row">
@@ -190,10 +190,11 @@ function Shell({
 
       <section className="hero">
         <p className="eyebrow">Colosseum Eternal · Solana</p>
-        <h1>Lock USDC against a GitHub issue. Release when the work ships.</h1>
+        <h1>Lock USDC to a milestone. Release when the work is done.</h1>
         <p className="lede">
-          Every issue hashes to a PDA. That account <em>is</em> the bounty — no backend, no
-          custodial wallet. Funders escrow SPL tokens; a builder claims; the funder releases on-chain.
+          A GitHub issue URL hashes to a PDA. That account <em>is</em> the escrow — no backend,
+          no custodial wallet, no brand. A funder locks tokens; a builder claims; the funder
+          releases on-chain.
         </p>
       </section>
 
@@ -300,7 +301,7 @@ function Shell({
             {shortKey(PROGRAM_ID)}
           </a>
           {" · "}
-          create → claim → release · no X, Discord, or captcha · distinct from agent marketplaces
+          create → claim → release · no X, Discord, or captcha
         </p>
       </footer>
     </div>
@@ -326,7 +327,7 @@ function DemoStrip({
       <ol>
         <li className={walletReady ? "done" : ""}>Connect Phantom on Devnet (airdrop SOL from faucet.solana.com).</li>
         <li className={config ? "done" : ""}>Initialize once if the config PDA is missing, then drip 50 qUSDC.</li>
-        <li>Fund a public GitHub issue (Account 1).</li>
+        <li>Fund a milestone from a public GitHub issue (Account 1).</li>
         <li>Switch Phantom account → Claim → paste a PR URL.</li>
         <li>Switch back → Release. Payment moves on-chain.</li>
       </ol>
@@ -386,13 +387,13 @@ function CreateForm({
         void onCreate(issueUrl, title, amount).catch(() => undefined);
       }}
     >
-      <h2>Create a quarry</h2>
+      <h2>Lock a milestone</h2>
       <p className="muted">
-        The canonical issue URL is hashed with SHA-256. That hash is the PDA seed — one bounty per
-        issue, anyone can later top up.
+        The canonical GitHub issue URL is hashed with SHA-256. That hash is the PDA seed — one
+        escrow per issue. Anyone can later top up.
       </p>
       <label>
-        GitHub issue
+        GitHub issue URL
         <input value={issueUrl} onChange={(e) => setIssueUrl(e.target.value)} required />
       </label>
       {hint && <p className="hint">{hint}</p>}
@@ -424,7 +425,7 @@ function Board({
   return (
     <section className="board">
       <div className="board-head">
-        <h2>Open quarries</h2>
+        <h2>Milestones</h2>
         <div className="filters">
           {(["all", "open", "claimed", "released", "cancelled"] as const).map((f) => (
             <button key={f} className={filter === f ? "on" : ""} onClick={() => setFilter(f)}>
@@ -434,7 +435,7 @@ function Board({
         </div>
       </div>
       {shown.length === 0 ? (
-        <p className="muted">No bounties on this cluster yet. Fund an issue to cut the first stone.</p>
+        <p className="muted">No milestones on this cluster yet. Fund a GitHub issue to open the first escrow.</p>
       ) : (
         <ul className="cards">
           {shown.map((b) => (
@@ -484,8 +485,8 @@ function BountyDetail({
   const isClaimant = wallet && bounty.claimant && bounty.claimant.equals(wallet);
 
   const role = useMemo(() => {
-    if (isFunder) return "You funded this quarry.";
-    if (isClaimant) return "You claimed this quarry.";
+    if (isFunder) return "You funded this milestone.";
+    if (isClaimant) return "You claimed this milestone.";
     return "Connected wallet is a spectator — claim if it is still open.";
   }, [isClaimant, isFunder]);
 
@@ -536,7 +537,7 @@ function BountyDetail({
       <div className="actions">
         {bounty.status === "open" && !isFunder && (
           <button disabled={!wallet || busy} onClick={() => void onClaim()}>
-            Claim this issue
+            Claim this milestone
           </button>
         )}
         {bounty.status === "open" && isFunder && (

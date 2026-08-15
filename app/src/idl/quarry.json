@@ -4,7 +4,7 @@
     "name": "quarry",
     "version": "0.1.0",
     "spec": "0.1.0",
-    "description": "Issue-addressable USDC milestone escrow for open-source work"
+    "description": "Generic USDC milestone escrow on Solana"
   },
   "instructions": [
     { "name": "initialize", "discriminator": [175, 175, 109, 31, 13, 152, 155, 237] },
