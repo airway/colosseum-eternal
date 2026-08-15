@@ -17,12 +17,10 @@ Demo mint is program-owned **qUSDC** (6 decimals, same interface as USDC). Produ
 
 ### Explorer
 
-These official-devnet transactions are real. They landed against `dWMh…`.
+Official-devnet loop against `dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2`:
 
-| What | Link |
+| What | Transaction |
 |---|---|
-| Program account | [dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2](https://explorer.solana.com/address/dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2?cluster=devnet) |
-| Deploy | [sCfQKrm93wBZjqM6aowCv7QNd9wVzdvdbcXVwJ1scdo6PizrqhGi411c8e4PJs4TCqKF51YkPWTc7zhWwXzueZc](https://explorer.solana.com/tx/sCfQKrm93wBZjqM6aowCv7QNd9wVzdvdbcXVwJ1scdo6PizrqhGi411c8e4PJs4TCqKF51YkPWTc7zhWwXzueZc?cluster=devnet) |
 | Initialize | [4boun3aKELDKWsE28YDg5WNks5Jmspgf4LqhENihDowUBExeSRFiL2G3C2FojDCDN51QPReJpyU5Gth75m9Fwcfi](https://explorer.solana.com/tx/4boun3aKELDKWsE28YDg5WNks5Jmspgf4LqhENihDowUBExeSRFiL2G3C2FojDCDN51QPReJpyU5Gth75m9Fwcfi?cluster=devnet) |
 | Drip | [2r1ocu45MXkip6c73UjFoLCX64x9nxV8gjjGrG4BjyKQ2j6byDFAU8t8f23izcqGpx2pZR18H6TrsmGhDSqCTfth](https://explorer.solana.com/tx/2r1ocu45MXkip6c73UjFoLCX64x9nxV8gjjGrG4BjyKQ2j6byDFAU8t8f23izcqGpx2pZR18H6TrsmGhDSqCTfth?cluster=devnet) |
 | Create | [4neEQjQLnK7XmP5emosRVYAireH7iCgtwNmUfw6ZhbZpHA9y4kkRzsnSiUAti1FTFRnNDxJZL5RoZmuBTWYdu3k9](https://explorer.solana.com/tx/4neEQjQLnK7XmP5emosRVYAireH7iCgtwNmUfw6ZhbZpHA9y4kkRzsnSiUAti1FTFRnNDxJZL5RoZmuBTWYdu3k9?cluster=devnet) |
