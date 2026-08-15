@@ -298,7 +298,7 @@ function Shell({
         <p>
           Program{" "}
           <a href={explorerAddr(PROGRAM_ID.toBase58(), cluster)} target="_blank" rel="noreferrer">
-            {shortKey(PROGRAM_ID)}
+            {PROGRAM_ID.toBase58()}
           </a>
           {" · "}
           create → claim → release · no X, Discord, or captcha
