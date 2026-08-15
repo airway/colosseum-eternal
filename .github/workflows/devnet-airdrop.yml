@@ -1,0 +1,33 @@
+# Maintainer helper: request faucet SOL from a GitHub-hosted IP.
+# Local IPs are often rate-limited; runners sometimes are not.
+name: devnet-airdrop
+
+on:
+  workflow_dispatch:
+    inputs:
+      address:
+        description: Devnet address to fund
+        required: true
+        type: string
+      sol:
+        description: SOL to request (1 or 2)
+        required: false
+        default: "2"
+        type: string
+
+jobs:
+  airdrop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install Solana CLI
+        run: |
+          sh -c "$(curl -sSfL https://release.anza.xyz/v2.1.21/install)"
+          echo "$HOME/.local/share/solana/install/active_release/bin" >> "$GITHUB_PATH"
+      - name: Request airdrop
+        run: |
+          set -euo pipefail
+          ADDR="${{ inputs.address }}"
+          AMT="${{ inputs.sol }}"
+          echo "Funding $ADDR with $AMT SOL on devnet"
+          solana airdrop "$AMT" "$ADDR" --url https://api.devnet.solana.com
+          solana balance "$ADDR" --url https://api.devnet.solana.com

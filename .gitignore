@@ -9,6 +9,7 @@ target
 test-ledger
 .local
 *.so
+!tests/fixtures/*.so
 id.json
 *-keypair.json
 app/dist

@@ -7,8 +7,16 @@
     "app": "npm run dev --prefix app",
     "build:app": "npm run build --prefix app",
     "test": "npm test --prefix app && cargo test --manifest-path programs/quarry/Cargo.toml --lib -- --nocapture",
+    "test:ix": "SBF_OUT_DIR=tests/fixtures npx --yes tsx --test tests/instructions.test.ts",
     "test:deployed": "npx --yes tsx tests/quarry.ts",
     "test:app": "npm test --prefix app",
+    "demo:devnet": "npx --yes tsx --tsconfig app/tsconfig.json app/scripts/devnet-demo.ts",
     "localnet": "bash scripts/localnet.sh"
+  },
+  "devDependencies": {
+    "@solana/spl-token": "^0.4.13",
+    "@solana/web3.js": "^1.98.4",
+    "solana-bankrun": "^0.4.0",
+    "tsx": "^4.20.3"
   }
 }

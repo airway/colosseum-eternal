@@ -189,11 +189,11 @@ function Shell({
       </header>
 
       <section className="hero">
-        <p className="eyebrow">Colosseum Eternal · Solana</p>
+        <p className="eyebrow">Solana · Devnet</p>
         <h1>Lock USDC to a milestone. Release when the work is done.</h1>
         <p className="lede">
-          A GitHub issue URL hashes to a PDA. That account <em>is</em> the escrow — no backend,
-          no custodial wallet, no brand. A funder locks tokens; a builder claims; the funder
+          A GitHub issue URL hashes to a PDA. That account <em>is</em> the escrow — no backend
+          and no custodial wallet. A funder locks tokens; a builder claims; the funder
           releases on-chain.
         </p>
       </section>
@@ -323,7 +323,7 @@ function DemoStrip({
 }) {
   return (
     <aside className="demo">
-      <h2>Judge path</h2>
+      <h2>Create → claim → release</h2>
       <ol>
         <li className={walletReady ? "done" : ""}>Connect Phantom on Devnet (airdrop SOL from faucet.solana.com).</li>
         <li className={config ? "done" : ""}>Initialize once if the config PDA is missing, then drip 50 qUSDC.</li>
