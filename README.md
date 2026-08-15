@@ -8,29 +8,29 @@ v1 release is a funder signature. Anyone can top up an open or claimed milestone
 
 ## Live (devnet)
 
-- **App:** https://quarry.astonishing-pedestrian.workers.dev/
-- **Program id:** [`AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus`](https://explorer.solana.com/address/AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus?cluster=devnet)
-- **Programdata:** [`FqT8qCeRpJ3ijSrPc3eLuZVZMVoMCuyghmAGygBnUtHa`](https://explorer.solana.com/address/FqT8qCeRpJ3ijSrPc3eLuZVZMVoMCuyghmAGygBnUtHa?cluster=devnet)
+- **App:** https://quarry.iceline.workers.dev/
+- **Program id:** [`7d6FakCQPwtnJLvQKkdCLwvao6dUxCh29cMhEBfGCXMW`](https://explorer.solana.com/address/7d6FakCQPwtnJLvQKkdCLwvao6dUxCh29cMhEBfGCXMW?cluster=devnet)
+- **Programdata:** [`FFofq2WrgSYR6KGBPHuVBqsu3pWS9ezxGDAKWijeAmpP`](https://explorer.solana.com/address/FFofq2WrgSYR6KGBPHuVBqsu3pWS9ezxGDAKWijeAmpP?cluster=devnet)
 
-`dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2` and `84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb` are dead. Do not treat them as the program.
+The Worker id is `7d6F…`. These are **not** the Worker id: `84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb`, `dWMhZhnsww1XpCzDMRKXdwhDTV4dyBgS3VPY3aDpsP2`, `AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus`. AvAX is still on-chain; it is not the UI.
 
 Demo mint is program-owned **qUSDC** (6 decimals, same interface as USDC). Production swaps the mint to Circle USDC on Solana: `4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU`.
 
 ### Explorer
 
-Official-devnet deploy of `AvAX…`. Create → claim → release txs are not listed until Launch Pad sends them.
+Official-devnet deploy of `7d6F…`. Create → claim → release txs are not listed until Launch Pad sends them.
 
 | What | Link |
 |---|---|
-| Program account | [AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus](https://explorer.solana.com/address/AvAXCEWyzds5QZVJYbrNSp8aTRjEt8Y6SSjSeLr6Eaus?cluster=devnet) |
-| Deploy | [3djbk8JPXF34BJmJ63aJmTRGE1ZS1txcKtNFRmqPXweg2ABUJ3adezTiePvHU4T9jGEpb5Bip3xB5jDcC5YdaRLM](https://explorer.solana.com/tx/3djbk8JPXF34BJmJ63aJmTRGE1ZS1txcKtNFRmqPXweg2ABUJ3adezTiePvHU4T9jGEpb5Bip3xB5jDcC5YdaRLM?cluster=devnet) |
+| Program account | [7d6FakCQPwtnJLvQKkdCLwvao6dUxCh29cMhEBfGCXMW](https://explorer.solana.com/address/7d6FakCQPwtnJLvQKkdCLwvao6dUxCh29cMhEBfGCXMW?cluster=devnet) |
+| Deploy | [56pUjsLgZo3rb4uW6rqv45gx1mrqjLrXoB6k5qrmKL5zrqNJprc8gw1rXeaHQ6XB2gc5BEHUtBfsfiZKRx56pBWe](https://explorer.solana.com/tx/56pUjsLgZo3rb4uW6rqv45gx1mrqjLrXoB6k5qrmKL5zrqNJprc8gw1rXeaHQ6XB2gc5BEHUtBfsfiZKRx56pBWe?cluster=devnet) |
 
 ## Use it
 
 You need two Phantom accounts (Account 1 = funder, Account 2 = builder). The program rejects self-deal.
 
 1. Install [Phantom](https://phantom.app). Switch it to **Devnet**. Airdrop SOL from [faucet.solana.com](https://faucet.solana.com).
-2. Open the [hosted app](https://quarry.astonishing-pedestrian.workers.dev/). Connect Phantom.
+2. Open the [hosted app](https://quarry.iceline.workers.dev/). Connect Phantom.
 3. If the config PDA is empty, click **Initialize program** (once).
 4. Click **Drip 50 qUSDC**.
 5. **Fund a milestone** — default example is a public Anchor issue. Lock 25 qUSDC.
