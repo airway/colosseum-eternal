@@ -3,6 +3,8 @@
 name: devnet-airdrop
 
 on:
+  push:
+    branches: [cursor/quarry-solana-escrow-c100]
   workflow_dispatch:
     inputs:
       address:
@@ -26,8 +28,8 @@ jobs:
       - name: Request airdrop
         run: |
           set -euo pipefail
-          ADDR="${{ inputs.address }}"
-          AMT="${{ inputs.sol }}"
+          ADDR="${{ inputs.address || 'D8xsmY2PqKgqErHAmdPGkgDPtyX1bd8MvM9qEDsYybF6' }}"
+          AMT="${{ inputs.sol || '2' }}"
           echo "Funding $ADDR with $AMT SOL on devnet"
           solana airdrop "$AMT" "$ADDR" --url https://api.devnet.solana.com
           solana balance "$ADDR" --url https://api.devnet.solana.com

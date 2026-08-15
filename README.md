@@ -8,7 +8,8 @@ v1 release is a funder signature. Anyone can top up an open or claimed milestone
 
 ## Live (devnet)
 
-- **App:** https://airway.github.io/colosseum-eternal/
+- **App:** https://quarry.astonishing-pedestrian.workers.dev
+- **Durable URL (after GitHub Pages is enabled):** https://airway.github.io/colosseum-eternal/
 - **Program:** [`84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb`](https://explorer.solana.com/address/84BnCFbsSUYNJVr2a1bQfFC8YNbhFUZLfpvwrecvwLsb?cluster=devnet)
 
 Demo mint is program-owned **qUSDC** (6 decimals, same interface as USDC). Production swaps the mint to Circle USDC on Solana: `4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU`.
